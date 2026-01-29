@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copiar Número</title>
+    <script>
+        function copiarNumero() {
+            var numero = document.getElementById("numero").textContent;
+            navigator.clipboard.writeText(numero).then(function() {
+                alert("Número copiado: " + numero);
+            }).catch(function(err) {
+                alert("Erro ao copiar o número: " + err);
+            });
+        }
+    </script>
+</head>
+<body>
+    <h2>Copiar Número</h2>
+    <p id="numero">022700740000173</p>
+    <button onclick="copiarNumero()">Copiar Número</button>
+</body>
+</html>
